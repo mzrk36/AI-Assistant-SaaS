@@ -63,6 +63,7 @@ In the Vercel dashboard, add these environment variables:
 
 ```
 DATABASE_URL=your_supabase_database_url
+VITE_API_KEY=your_api_key
 VITE_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
 GEMINI_API_KEY=your_gemini_api_key
 ```
@@ -118,6 +119,9 @@ GEMINI_API_KEY=your_gemini_api_key
 ```bash
 # Database URL format for Supabase
 DATABASE_URL=postgresql://[user]:[password]@[host]:[port]/[database]?sslmode=require
+
+# API Key (General purpose)
+VITE_API_KEY=your_api_key_here
 
 # Clerk Publishable Key format
 VITE_CLERK_PUBLISHABLE_KEY=pk_test_...
