@@ -1,7 +1,8 @@
 import { drizzle } from "drizzle-orm/neon-http";
 import { neon } from "@neondatabase/serverless";
 import { eq } from "drizzle-orm";
-import { type IStorage, type User, type InsertUser, type FAQ, type InsertFAQ, type Conversation, type InsertConversation, type Message, type InsertMessage } from "./storage";
+import { type IStorage } from "./storage";
+import { type User, type InsertUser, type FAQ, type InsertFAQ, type Conversation, type InsertConversation, type Message, type InsertMessage } from "@shared/schema";
 import { users, faqs, conversations, messages } from "@shared/schema";
 
 export class SupabaseStorage implements IStorage {
