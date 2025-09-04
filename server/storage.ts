@@ -145,4 +145,7 @@ export class MemStorage implements IStorage {
   }
 }
 
-export const storage = new MemStorage();
+import { SupabaseStorage } from "./supabaseStorage";
+
+// Use Supabase storage when DATABASE_URL is available, otherwise use memory storage
+export const storage = process.env.DATABASE_URL ? new SupabaseStorage() : new MemStorage();
